@@ -1,0 +1,5 @@
+# Buraq Power Rentals - upload to the website's main folder.
+User-agent: *
+Allow: /
+
+Sitemap: https://buraqpowerrentals.com/sitemap.xml
